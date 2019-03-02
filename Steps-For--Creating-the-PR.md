@@ -1,0 +1,8 @@
+> Talk to one of the mentors of the project, about the issue that you think you will be working on.
+
+> Have a discussion about the issue for a kickstart.
+
+> It would be great to have test cases around the issue that you will be working on, you can always get help from one of our mentors.
+
+> While creating a PR, add the issue number in the description of the PR. For example: If issue no. is ` 3 `.
+Add ` #3 ` in the description.
