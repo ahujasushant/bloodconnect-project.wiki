@@ -10,5 +10,7 @@
 
 > Naming your branch. For example: Your Name is John Dallas, and issue no. you working on is `3`. So, the branch name should be `JD-3-short-issue-description`.
 
+> Before creating a PR, merge branch master to your branch
+
 > While creating a PR, add the issue number in the description of the PR. For example: If issue no. is ` 3 `.
 Add ` #3 ` in the description.
